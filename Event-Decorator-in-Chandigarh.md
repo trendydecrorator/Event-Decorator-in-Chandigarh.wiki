@@ -1,0 +1,1 @@
+Event planners are so important nowadays if you want to have a special and well-managed Event. Whether you are planning birthday parties, weddings, engagement parties, and many more. With the help of [**Event Decorator in Chandigarh**](https://www.trendydecorator.com), you can bring your dreamy event come true.
